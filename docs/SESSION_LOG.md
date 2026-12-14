@@ -2,6 +2,56 @@
 
 Reverse chronological. Quick capture after each session: what happened, what was decided, what's next.
 
+## 2026-12-14 — Cycle of Shells merge: already done (2026-10-27); checks on dev; STATUS corrected
+
+**Next: the fixes chunk — "Lesson complete" and the follow-up wording in Cycle of Shells, plus the three items under "Flagged for later" below.**
+
+The day's chunk was "merge `cycle-of-shells` into `dev`". The survey
+found nothing to merge: the branch was fast-forwarded into `dev` on
+2026-10-27 (reflog; the 10-27 entry below), and the 2026-11-16 tutorial
+work (`cc4bcf1`, `5ed838e`) was committed straight to `dev`. No
+`cycle-of-shells` branch exists on the Mac mini, the MacBook or origin.
+`dev` on the mini was at `b8db186`, equal to origin, working tree clean.
+The stale "Cycle of Shells merge — parked (2026-11-13)" lines in
+STATUS are what made it look unmerged. No code changed today.
+
+### Checked by Dustin (Mac mini, Chrome, Launchkey 49)
+- Flask starts clean on 5001 (started by hand in a new `flask` tmux
+  session; no tmux server was running).
+- Cycle of Shells opens from the Games menu; every script loads.
+- A drill round plays over MIDI: notes seen, shells marked, moves on.
+- Tutorial Lesson 3 (`?lesson=3`) loads, takes MIDI and advances.
+- Player: Listen plays and MIDI notes register.
+- Voicing Explorer: loads and plays. It has no MIDI input (never built;
+  deferred in the spec), so played keys not lighting there is expected.
+
+### Docs
+- STATUS: branch list says `cycle-of-shells` is merged and deleted
+  everywhere; the "Cycle of Shells merge" item removed from Parked and
+  from the Current Focus paragraph; "Last updated" set to today.
+
+### Flagged for later
+- **Background tabs keep answering MIDI.** With a Cycle of Shells tab
+  left open behind the player (and then behind /voicings), every
+  Launchkey note also sounded a low C. Closing the other tabs stopped
+  it. Which tab made the sound, and why a low C rather than the played
+  note, was not looked into. Options: ignore MIDI while
+  `document.hidden`, or find what plays the low C.
+- **Launchkey 49 range.** The game's keyboard is drawn C1–C6; the
+  Launchkey 49 covers C2–C6 as the game labels them. Noticed as a
+  mismatch only; it did not block any chord today.
+- **The player imports a game module.** `static/player/player.js`
+  takes `createShellInput` from `static/games/cycle-of-shells-input.js`.
+  Hot-plug itself lives once, in `static/shared/midi-input.js`, and the
+  wrapper sits on top of it, so there is no duplicate hot-plug code;
+  the wrapper is shared in practice and could move to `static/shared/`
+  under a neutral name. Not refactored.
+- `songlab-up` was not found as a command on the mini (it is described
+  in DEV_SETUP as `~/bin/songlab-up`; `~/bin` may not be on PATH, or the
+  script may be missing). Not checked.
+- STATUS Parked still says the Pi noodle catcher is waiting for the Pi.
+  Left as written; Dustin to update.
+
 ## 2026-11-20 — Player: the band, sampled drums, "Band slows down for me" as a steadiness score, dev tuning panel, rack regrouped by mode
 
 **Next: tuning run with Weston at the RD-2000. MacBook, /player?dev=1, Run Rudolph Run, 'Band slows down for me' ticked, tempo 100%, count-in 1. Watch the score meter, adjust sliders, then Copy settings and paste into chat.**

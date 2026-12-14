@@ -1,6 +1,6 @@
 # SongLab Project Status
 
-**Last updated:** 2026-11-18
+**Last updated:** 2026-12-14
 **Branch:** `dev` — all active work. Cycle of Shells merged 2026-10-27;
 Voicing Explorer Sessions 1–6.5 merged `df0e2fc`; Learn Phase 0 + Phase 1
 topics merged via `learn-topics`; Cantor v1; MIDI multi-port fix `57afaa9`.
@@ -11,7 +11,8 @@ Other branches: `archive/cantor` (presentational arc, archived
 `archive/cantor-presentational-spike` (origin only; validated spike,
 known-good reference) · `main` (stale — last commit `0d9efe4`
 2026-04-12, ~138 behind dev; fast-forward or retire before any deploy) ·
-`cycle-of-shells` (merged; delete).
+`cycle-of-shells` (merged 2026-10-27; deleted on the Mac mini, the
+MacBook and origin, confirmed 2026-12-14).
 **Deploy:** none. The Railway project was deleted in Oct 2026. Development
 is local on the Mac mini; a deploy will be set up fresh later (hardening
 list: `docs/AUDIT-2026-10-27.md` §3 "Before any public deploy").
@@ -193,7 +194,6 @@ torus math in two (audit §3).
   canvas (open).
 - **Harmonograph** — `/harmonograph` sandbox at Stage 2, frozen since
   April, unlinked from the nav by design.
-- **Cycle of Shells merge** — parked (2026-11-13) behind the kids' track.
 - **Pi noodle catcher** — parked until the Pi arrives (expected the week
   of 2026-11-16).
 - **Chord-melody classifier** — `archive/chord-melody-research` branch, paused
@@ -284,8 +284,9 @@ smoke test. Next, in order: kids' track
 content (Carol for Edie; Feel Good Inc. / Run Rudolph Run for Weston),
 the warm-up screen, and the practice log (`createResultLog` with key
 `songlab_results_player`, hanging off `practiceEvent` in `player.js`).
-Parked: the Cycle of Shells merge and the Pi noodle catcher (the Pi
-arrives the week of 2026-11-16). Current state block below.
+Parked: the Pi noodle catcher (the Pi arrives the week of 2026-11-16).
+(This line used to park "the Cycle of Shells merge" too; the game had
+already merged on 2026-10-27, corrected 2026-12-14.) Current state block below.
 
 **Voicing Explorer analysis arc (2026-10-14, branch `voicing-explorer`)**
 was the active workstream before that. Motivated by a voiced practice score of
